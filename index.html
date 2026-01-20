@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inicio | Wasser</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true" style="background:rgba(255,255,255,.06); overflow:hidden;"><img src="assets/img/hero-sostenibilidad.png" alt="Wasser SpA" style="width:100%;height:100%;object-fit:contain; padding:4px" /></div>
+        <div>
+          <div class="name">WASSER</div>
+          <div class="tag">Simulador documental (HTML estático)</div>
+        </div>
+      </div>
+      <div class="navlinks">
+        <a class="chip" data-nav href="index.html">Inicio</a>
+        <a class="chip" data-nav href="documentos.html">Documentos</a>
+        <a class="chip" data-nav href="validador.html">Validador</a>
+        <a class="chip" data-nav href="login.html">Login</a>
+        <a class="chip" data-nav href="about.html">Sobre</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="hero">
+  <div class="container">
+    <div class="heroGrid">
+      <div>
+        <h1 class="hTitle">Portal Documental Wasser</h1>
+        <p class="hSub">
+          Simulador web para navegar carpetas y documentos de forma simple y ordenada.
+          Ideal para demostrar estructura documental, control de accesos (demo) y trazabilidad básica.
+        </p>
+        <div class="ctaRow">
+          <a class="btn primary" href="documentos.html">
+            <span style="filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))">📁</span> Inicia tus trámites / documentos
+          </a>
+          <a class="btn" href="validador.html">✅ Validador (demo)</a>
+          <a class="btn" href="login.html">🔐 Iniciar sesión (demo)</a>
+        </div>
+        <div style="margin-top:12px" class="small">
+          Consejo: publica en GitHub Pages para compartir un link con tu equipo o clientes.
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardPad">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px">
+            <div style="font-weight:900;letter-spacing:.3px">Vista previa</div>
+            <span class="badge ok">● Online</span>
+          </div>
+          <div style="border-radius:18px; overflow:hidden; border:1px solid var(--line); background:rgba(255,255,255,.03)">
+            <img src="assets/img/hero-sostenibilidad.png" alt="Wasser" style="width:100%; display:block"/>
+          </div>
+          <div style="margin-top:12px;color:var(--muted);font-size:13px;line-height:1.5">
+            Estructura por áreas (Operaciones, RRHH, Calidad) + biblioteca pública.
+            Incluye búsqueda y simulación de permisos por rol.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <div class="sectionTitle">
+      <h2>Accesos rápidos</h2>
+      <span>Simulador tipo portal</span>
+    </div>
+
+    <div class="grid">
+      <a class="tile" href="documentos.html">
+        <div class="icon"><img src="assets/img/icons/folder.svg" alt="" /></div>
+        <div>
+          <h3>Documentos</h3>
+          <p>Navega carpetas y abre documentos con vista previa (demo).</p>
+        </div>
+      </a>
+
+      <a class="tile" href="validador.html">
+        <div class="icon"><img src="assets/img/icons/check.svg" alt="" /></div>
+        <div>
+          <h3>Validador</h3>
+          <p>Valida un folio/código (simulación) y muestra resultado.</p>
+        </div>
+      </a>
+
+      <a class="tile" href="login.html">
+        <div class="icon"><img src="assets/img/icons/lock.svg" alt="" /></div>
+        <div>
+          <h3>Login</h3>
+          <p>Inicio de sesión de demostración (sin backend).</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <div class="card">
+      <div class="cardPad">
+        <div class="sectionTitle">
+          <h2>¿Qué puedes simular aquí?</h2>
+          <span>para un proyecto de empresa</span>
+        </div>
+        <div class="grid">
+          <div class="tile">
+            <div class="icon">🧩</div>
+            <div>
+              <h3>Estructura documental</h3>
+              <p>Carpetas y subcarpetas con documentos, tags, estado y responsable (extensible).</p>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="icon">🔎</div>
+            <div>
+              <h3>Búsqueda</h3>
+              <p>Filtra por nombre y por tags para encontrar documentos rápido.</p>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="icon">🛡️</div>
+            <div>
+              <h3>Permisos por rol</h3>
+              <p>Simulación para mostrar “quién ve qué” sin configurar SharePoint aún.</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:10px" class="small">Todo corre 100% local (HTML/CSS/JS). Sin base de datos.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="footerGrid">
+      <div>
+        <div style="font-weight:800;color:var(--text)">WASSER</div>
+        <div style="margin-top:6px">Simulador documental (demo) • <span data-year></span></div>
+      </div>
+      <div>
+        <div style="font-weight:800;color:var(--text)">Tips</div>
+        <div style="margin-top:6px">Edita <span class="kbd">data/estructura.json</span> para cambiar carpetas, docs y permisos.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/common.js"></script>
+<img src="assets/img/logo-wasser.png" class="logo-fixed" alt="Wasser SpA"/>
+</body>
+</html>

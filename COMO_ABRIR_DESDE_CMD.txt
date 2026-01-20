@@ -1,0 +1,10 @@
+PASOS PARA ABRIR EL SITIO DESDE CMD (WINDOWS)
+
+1) Abre CMD dentro de esta carpeta (donde esta index.html)
+2) Ejecuta:
+   python -m http.server 8000
+
+3) Abre en Chrome:
+   http://localhost:8000/index.html
+
+Para cerrar el servidor: Ctrl + C

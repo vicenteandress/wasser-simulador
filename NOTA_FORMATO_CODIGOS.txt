@@ -1,0 +1,7 @@
+FORMATO DE CODIGOS
+- Se ajustó la numeración a formato con cero a la izquierda para 1–9: A01, A02, ... A09.
+- Para 10 o más se omite el cero: A10, A11, ...
+Aplica a subcarpetas (A01.., B01.., C01.., D01.., etc.).
+
+Para cargar documentos reales:
+Edita data/estructura.json y agrega elementos en cada 'documentos' manteniendo el orden.
